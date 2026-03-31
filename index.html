@@ -1,0 +1,427 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Home / X</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <span id="theme-light" class="sr-only" aria-hidden="true"></span>
+    <span id="theme-dark" class="sr-only" aria-hidden="true"></span>
+
+    <!-- Inline SVG icon sprite (avoids external icon dependencies) -->
+    <svg class="sr-only" aria-hidden="true" focusable="false">
+      <symbol id="i-x" viewBox="0 0 120 120">
+        <path d="M92.1 17H106L75.6 51.6 111 103H83.7L62.3 72.5 35.5 103H21.5L54 66.1 20 17H48l19.4 27.7L92.1 17Zm-4.9 78.3h7.7L43.9 24.2h-8.3l51.6 71.1Z" />
+      </symbol>
+      <symbol id="i-home" viewBox="0 0 24 24">
+        <path d="M12 3 3 10.2v10.8h7.2v-6.6h3.6V21H21V10.2L12 3z" />
+      </symbol>
+      <symbol id="i-hash" viewBox="0 0 24 24">
+        <path d="M10.5 3 9.8 8H6v2h3.5l-.6 4H5v2h3.6l-.8 5h2l.8-5h4l-.8 5h2l.8-5H21v-2h-3.4l.6-4H22V8h-3.5l.8-5h-2l-.8 5h-4l.8-5h-2zm.7 7h4l-.6 4h-4l.6-4z" />
+      </symbol>
+      <symbol id="i-bell" viewBox="0 0 24 24">
+        <path d="M12 22a2.2 2.2 0 0 0 2.2-2.2h-4.4A2.2 2.2 0 0 0 12 22zm6.4-6.2V11a6.4 6.4 0 0 0-4.9-6.2V4a1.5 1.5 0 1 0-3 0v.8A6.4 6.4 0 0 0 5.6 11v4.8L4 17.4V19h16v-1.6l-1.6-1.6z" />
+      </symbol>
+      <symbol id="i-mail" viewBox="0 0 24 24">
+        <path d="M3 6h18v12H3V6zm2 2v.4l7 4.6 7-4.6V8H5zm14 2.7-7 4.6-7-4.6V16h14v-5.3z" />
+      </symbol>
+      <symbol id="i-bookmark" viewBox="0 0 24 24">
+        <path d="M6 3h12v18l-6-4-6 4V3zm2 2v12.3l4-2.7 4 2.7V5H8z" />
+      </symbol>
+      <symbol id="i-list" viewBox="0 0 24 24">
+        <path d="M4 6h2v2H4V6zm4 0h12v2H8V6zm-4 5h2v2H4v-2zm4 0h12v2H8v-2zm-4 5h2v2H4v-2zm4 0h12v2H8v-2z" />
+      </symbol>
+      <symbol id="i-user" viewBox="0 0 24 24">
+        <path d="M12 12a4.2 4.2 0 1 0-4.2-4.2A4.2 4.2 0 0 0 12 12zm0 2c-4.2 0-8 2-8 5v2h16v-2c0-3-3.8-5-8-5z" />
+      </symbol>
+      <symbol id="i-more" viewBox="0 0 24 24">
+        <path d="M6 10.5a1.5 1.5 0 1 0 0 3 1.5 1.5 0 0 0 0-3zm6 0a1.5 1.5 0 1 0 0 3 1.5 1.5 0 0 0 0-3zm6 0a1.5 1.5 0 1 0 0 3 1.5 1.5 0 0 0 0-3z" />
+      </symbol>
+      <symbol id="i-feather" viewBox="0 0 24 24">
+        <path d="M20.8 3.2c-3.7-1.1-8.5.9-11.8 4.2-2.4 2.4-4 5.6-4.1 8.7L3 21l4.9-1.9c3.1-.1 6.3-1.7 8.7-4.1 3.3-3.3 5.3-8.1 4.2-11.8zM7.4 16.6c.6-2.4 2-4.9 3.9-6.8 2.4-2.4 5.6-3.9 8.1-3.4.4 2.5-1 5.7-3.4 8.1-1.9 1.9-4.4 3.3-6.8 3.9l-1.8.4 0-1.5z" />
+      </symbol>
+      <symbol id="i-search" viewBox="0 0 24 24">
+        <path d="M10.5 3a7.5 7.5 0 1 0 4.6 13.4l4.8 4.8 1.4-1.4-4.8-4.8A7.5 7.5 0 0 0 10.5 3zm0 2a5.5 5.5 0 1 1 0 11 5.5 5.5 0 0 1 0-11z" />
+      </symbol>
+      <symbol id="i-media" viewBox="0 0 24 24">
+        <path d="M4 5h16v14H4V5zm2 2v10h12V7H6zm2 8 2.8-3.4 2.2 2.6 1.6-2 3.4 3.8H8z" />
+      </symbol>
+      <symbol id="i-gif" viewBox="0 0 24 24">
+        <path d="M4 6h16v12H4V6zm2 2v8h12V8H6zm1 1h3v2H9v1h1v2H7V9zm5 0h2v6h-2V9zm3 0h3v2h-1v4h-2V9z" />
+      </symbol>
+      <symbol id="i-poll" viewBox="0 0 24 24">
+        <path d="M5 3h2v18H5V3zm6 4h2v14h-2V7zm6 6h2v8h-2v-8z" />
+      </symbol>
+      <symbol id="i-emoji" viewBox="0 0 24 24">
+        <path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20zm-3 8a1.4 1.4 0 1 1 0-2.8A1.4 1.4 0 0 1 9 10zm6 0a1.4 1.4 0 1 1 0-2.8A1.4 1.4 0 0 1 15 10zm-6.2 3.4h6.4a3.6 3.6 0 0 1-6.4 0z" />
+      </symbol>
+      <symbol id="i-schedule" viewBox="0 0 24 24">
+        <path d="M7 3h2v2h6V3h2v2h3v16H4V5h3V3zm13 6H6v10h14V9zm-9 2h2v6h-2v-6z" />
+      </symbol>
+      <symbol id="i-reply" viewBox="0 0 24 24">
+        <path d="M10 9V5L3 12l7 7v-4c6 0 9 2 11 6-1-7-5-12-11-12z" />
+      </symbol>
+      <symbol id="i-rt" viewBox="0 0 24 24">
+        <path d="M7 7h10l-2-2 1.4-1.4L21.8 9l-5.4 5.4L15 13l2-2H7V7zm10 10H7l2 2-1.4 1.4L2.2 15l5.4-5.4L9 11l-2 2h10v4z" />
+      </symbol>
+      <symbol id="i-like" viewBox="0 0 24 24">
+        <path d="M12 21s-7-4.4-9.6-8.8C.5 8.5 2.7 5 6.3 5c2 0 3.2 1 3.7 1.7C10.5 6 11.7 5 13.7 5c3.6 0 5.8 3.5 3.9 7.2C19 16.6 12 21 12 21z" />
+      </symbol>
+      <symbol id="i-share" viewBox="0 0 24 24">
+        <path d="M18 8a3 3 0 0 0-2.4 1.2l-6.1-3.1a3 3 0 1 0 0 11.8l6.1-3.1A3 3 0 1 0 18 8z" />
+      </symbol>
+      <symbol id="i-close" viewBox="0 0 24 24">
+        <path d="m7 7 10 10m0-10L7 17" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" />
+      </symbol>
+      <symbol id="i-hamburger" viewBox="0 0 24 24">
+        <path d="M4 7h16v2H4V7zm0 5h16v2H4v-2zm0 5h16v2H4v-2z" />
+      </symbol>
+      <symbol id="i-kebab" viewBox="0 0 24 24">
+        <path d="M12 5.5a1.6 1.6 0 1 0 0 3.2 1.6 1.6 0 0 0 0-3.2zm0 6.4a1.6 1.6 0 1 0 0 3.2 1.6 1.6 0 0 0 0-3.2zm0 6.4a1.6 1.6 0 1 0 0 3.2 1.6 1.6 0 0 0 0-3.2z" />
+      </symbol>
+    </svg>
+
+    <input id="navToggle" type="checkbox" class="sr-only" aria-hidden="true" />
+    <div class="drawer" aria-hidden="true">
+      <label class="drawer__backdrop" for="navToggle"></label>
+      <aside class="drawer__panel" aria-label="Mobile navigation">
+        <div class="drawer__top">
+          <strong>Menu</strong>
+          <label class="drawer__close" for="navToggle" aria-label="Close">
+            <svg><use href="#i-close" /></svg>
+          </label>
+        </div>
+        <nav class="nav">
+          <div class="nav-links--light">
+            <a class="is-active" href="index.html"><svg><use href="#i-home" /></svg><span>Home</span></a>
+            <a href="explore.html"><svg><use href="#i-hash" /></svg><span>Explore</span></a>
+            <a href="index.html"><svg><use href="#i-bell" /></svg><span>Notifications</span></a>
+            <a href="index.html"><svg><use href="#i-mail" /></svg><span>Messages</span></a>
+            <a href="index.html"><svg><use href="#i-bookmark" /></svg><span>Bookmarks</span></a>
+            <a href="index.html"><svg><use href="#i-list" /></svg><span>Lists</span></a>
+            <a href="index.html"><svg><use href="#i-user" /></svg><span>Profile</span></a>
+            <a href="index.html"><svg><use href="#i-more" /></svg><span>More</span></a>
+            <a href="login.html"><svg><use href="#i-user" /></svg><span>Login</span></a>
+          </div>
+          <div class="nav-links--dark">
+            <a class="is-active" href="index.html#theme-dark"><svg><use href="#i-home" /></svg><span>Home</span></a>
+            <a href="explore.html#theme-dark"><svg><use href="#i-hash" /></svg><span>Explore</span></a>
+            <a href="index.html#theme-dark"><svg><use href="#i-bell" /></svg><span>Notifications</span></a>
+            <a href="index.html#theme-dark"><svg><use href="#i-mail" /></svg><span>Messages</span></a>
+            <a href="index.html#theme-dark"><svg><use href="#i-bookmark" /></svg><span>Bookmarks</span></a>
+            <a href="index.html#theme-dark"><svg><use href="#i-list" /></svg><span>Lists</span></a>
+            <a href="index.html#theme-dark"><svg><use href="#i-user" /></svg><span>Profile</span></a>
+            <a href="index.html#theme-dark"><svg><use href="#i-more" /></svg><span>More</span></a>
+            <a href="login.html#theme-dark"><svg><use href="#i-user" /></svg><span>Login</span></a>
+          </div>
+        </nav>
+        <a class="compose-btn" href="#compose"><span>Post</span></a>
+      </aside>
+    </div>
+
+    <header class="mobile-bar">
+      <label class="hamburger" for="navToggle" aria-label="Open menu">
+        <svg><use href="#i-hamburger" /></svg>
+      </label>
+      <div class="mobile-brand" aria-label="X">
+        <svg class="brand-mark" aria-hidden="true"><use href="#i-x" /></svg>
+        <span>Home</span>
+      </div>
+      <a class="icon-btn" href="#compose" aria-label="Compose">
+        <svg><use href="#i-feather" /></svg>
+      </a>
+    </header>
+
+    <div class="app">
+      <aside class="sidebar" aria-label="Primary">
+        <a class="sidebar__brand" href="index.html" aria-label="X home">
+          <svg class="brand-mark" aria-hidden="true"><use href="#i-x" /></svg>
+        </a>
+
+        <nav class="nav" aria-label="Navigation">
+          <div class="nav-links--light">
+            <a class="is-active" href="index.html"><svg><use href="#i-home" /></svg><span>Home</span></a>
+            <a href="explore.html"><svg><use href="#i-hash" /></svg><span>Explore</span></a>
+            <a href="index.html"><svg><use href="#i-bell" /></svg><span>Notifications</span></a>
+            <a href="index.html"><svg><use href="#i-mail" /></svg><span>Messages</span></a>
+            <a href="index.html"><svg><use href="#i-bookmark" /></svg><span>Bookmarks</span></a>
+            <a href="index.html"><svg><use href="#i-list" /></svg><span>Lists</span></a>
+            <a href="index.html"><svg><use href="#i-user" /></svg><span>Profile</span></a>
+            <a href="index.html"><svg><use href="#i-more" /></svg><span>More</span></a>
+          </div>
+          <div class="nav-links--dark">
+            <a class="is-active" href="index.html#theme-dark"><svg><use href="#i-home" /></svg><span>Home</span></a>
+            <a href="explore.html#theme-dark"><svg><use href="#i-hash" /></svg><span>Explore</span></a>
+            <a href="index.html#theme-dark"><svg><use href="#i-bell" /></svg><span>Notifications</span></a>
+            <a href="index.html#theme-dark"><svg><use href="#i-mail" /></svg><span>Messages</span></a>
+            <a href="index.html#theme-dark"><svg><use href="#i-bookmark" /></svg><span>Bookmarks</span></a>
+            <a href="index.html#theme-dark"><svg><use href="#i-list" /></svg><span>Lists</span></a>
+            <a href="index.html#theme-dark"><svg><use href="#i-user" /></svg><span>Profile</span></a>
+            <a href="index.html#theme-dark"><svg><use href="#i-more" /></svg><span>More</span></a>
+          </div>
+        </nav>
+
+        <a class="compose-btn" href="#compose"><span>Post</span></a>
+
+        <a class="sidebar__profile" href="login.html" aria-label="Account">
+          <div class="profile-mini">
+            <div class="avatar" aria-hidden="true">
+              <img src="assets/avatar.svg" alt="" />
+            </div>
+            <div>
+              <strong>Yoyo</strong>
+              <span>@yoyofsai</span>
+            </div>
+          </div>
+          <svg class="kebab" aria-hidden="true"><use href="#i-kebab" /></svg>
+        </a>
+      </aside>
+
+      <main class="main" id="main" aria-label="Timeline">
+        <header class="header">
+          <div class="header__left">
+            <svg class="brand-mark" aria-hidden="true" style="width:20px;height:20px;opacity:.95"><use href="#i-x" /></svg>
+            <div class="header__title">Home</div>
+          </div>
+          <div class="header__actions">
+            <input class="sr-only" id="themeToggle" type="checkbox" />
+            <label class="toggle" for="themeToggle" title="Toggle theme">
+              <span class="toggle__text">Theme</span>
+              <span class="switch" aria-hidden="true"></span>
+            </label>
+            <a class="icon-btn" href="login.html" aria-label="Login">
+              <svg><use href="#i-user" /></svg>
+            </a>
+          </div>
+        </header>
+
+        <section class="feed" aria-label="Feed">
+          <section class="compose-inline" aria-label="Compose tweet">
+            <div class="avatar" aria-hidden="true">
+              <img src="assets/avatar.svg" alt="" />
+            </div>
+            <div style="min-width:0;flex:1">
+              <textarea aria-label="What is happening?" placeholder="What is happening?"></textarea>
+              <div class="compose-inline__actions">
+                <div class="pill-row" aria-hidden="true">
+                  <button class="chip-btn" type="button" aria-label="Media"><svg><use href="#i-media" /></svg></button>
+                  <button class="chip-btn" type="button" aria-label="GIF"><svg><use href="#i-gif" /></svg></button>
+                  <button class="chip-btn" type="button" aria-label="Poll"><svg><use href="#i-poll" /></svg></button>
+                  <button class="chip-btn" type="button" aria-label="Emoji"><svg><use href="#i-emoji" /></svg></button>
+                  <button class="chip-btn" type="button" aria-label="Schedule"><svg><use href="#i-schedule" /></svg></button>
+                </div>
+                <button class="post-btn" type="button" aria-disabled="true">Post</button>
+              </div>
+            </div>
+          </section>
+
+          <article class="tweet" aria-label="Tweet">
+            <div class="avatar" aria-hidden="true">
+              <img src="assets/avatar.svg" alt="" />
+            </div>
+            <div class="tweet__body">
+              <div class="tweet__meta">
+                <span class="tweet__name">X Design</span>
+                <span class="tweet__handle">@xdesign</span>
+                <span class="dot">·</span>
+                <time class="tweet__time" datetime="2026-03-31T09:12:00">2h</time>
+              </div>
+              <p class="tweet__text">
+                Building a pixel-perfect timeline clone with pure HTML + CSS. No scripts, just layout, tokens, and micro-interactions.
+                <a href="explore.html" style="color:var(--brand)">Explore</a>
+              </p>
+              <div class="tweet__media" role="img" aria-label="Preview card">
+                <div class="media-caption">Responsive grid • Sticky header • CSS-only modal</div>
+              </div>
+              <div class="tweet__actions" aria-label="Engagement">
+                <button class="action action--reply" type="button"><svg><use href="#i-reply" /></svg><span>142</span></button>
+                <button class="action action--rt" type="button"><svg><use href="#i-rt" /></svg><span>2,018</span></button>
+                <button class="action action--like" type="button"><svg><use href="#i-like" /></svg><span>18.6K</span></button>
+                <button class="action action--share" type="button"><svg><use href="#i-share" /></svg><span>Share</span></button>
+              </div>
+            </div>
+          </article>
+
+          <article class="tweet" aria-label="Tweet">
+            <div class="avatar" aria-hidden="true">
+              <img src="assets/avatar.svg" alt="" />
+            </div>
+            <div class="tweet__body">
+              <div class="tweet__meta">
+                <span class="tweet__name">Frontend Weekly</span>
+                <span class="tweet__handle">@frontendwk</span>
+                <span class="dot">·</span>
+                <time class="tweet__time" datetime="2026-03-31T08:10:00">3h</time>
+              </div>
+              <p class="tweet__text">
+                CSS-only interactivity checklist:
+                <strong>drawer</strong>, <strong>:target modal</strong>, <strong>tabs</strong>, <strong>prefers-color-scheme</strong>, and <strong>:has()</strong> theming.
+              </p>
+              <div class="tweet__actions" aria-label="Engagement">
+                <button class="action action--reply" type="button"><svg><use href="#i-reply" /></svg><span>58</span></button>
+                <button class="action action--rt" type="button"><svg><use href="#i-rt" /></svg><span>402</span></button>
+                <button class="action action--like" type="button"><svg><use href="#i-like" /></svg><span>4,120</span></button>
+                <button class="action action--share" type="button"><svg><use href="#i-share" /></svg><span>Share</span></button>
+              </div>
+            </div>
+          </article>
+
+          <article class="tweet" aria-label="Tweet">
+            <div class="avatar" aria-hidden="true">
+              <img src="assets/avatar.svg" alt="" />
+            </div>
+            <div class="tweet__body">
+              <div class="tweet__meta">
+                <span class="tweet__name">Product</span>
+                <span class="tweet__handle">@product</span>
+                <span class="dot">·</span>
+                <time class="tweet__time" datetime="2026-03-31T06:01:00">5h</time>
+              </div>
+              <p class="tweet__text">
+                Trending panel hover states, category tags, and tweet counts can feel real even when static. It’s all spacing and typography.
+                <a href="explore.html" style="color:var(--brand)">#Explore</a>
+              </p>
+              <div class="tweet__actions" aria-label="Engagement">
+                <button class="action action--reply" type="button"><svg><use href="#i-reply" /></svg><span>21</span></button>
+                <button class="action action--rt" type="button"><svg><use href="#i-rt" /></svg><span>113</span></button>
+                <button class="action action--like" type="button"><svg><use href="#i-like" /></svg><span>1,004</span></button>
+                <button class="action action--share" type="button"><svg><use href="#i-share" /></svg><span>Share</span></button>
+              </div>
+            </div>
+          </article>
+
+          <article class="tweet" aria-label="Tweet (loading)">
+            <div class="avatar skeleton" aria-hidden="true"></div>
+            <div class="tweet__body">
+              <div class="tweet__meta">
+                <div class="skeleton" style="height:14px;width:180px;border-radius:999px"></div>
+              </div>
+              <div class="skeleton" style="height:12px;width:92%;border-radius:999px;margin-top:10px"></div>
+              <div class="skeleton" style="height:12px;width:76%;border-radius:999px;margin-top:8px"></div>
+              <div class="skeleton" style="height:150px;border-radius:16px;margin-top:12px"></div>
+              <div class="tweet__actions" style="margin-top:12px">
+                <span class="skeleton" style="height:18px;width:70px;border-radius:999px"></span>
+                <span class="skeleton" style="height:18px;width:70px;border-radius:999px"></span>
+                <span class="skeleton" style="height:18px;width:70px;border-radius:999px"></span>
+                <span class="skeleton" style="height:18px;width:70px;border-radius:999px"></span>
+              </div>
+            </div>
+          </article>
+        </section>
+      </main>
+
+      <aside class="widgets" aria-label="Widgets">
+        <div class="search" aria-label="Search">
+          <div class="search__bar">
+            <svg aria-hidden="true"><use href="#i-search" /></svg>
+            <input type="search" placeholder="Search" aria-label="Search" />
+          </div>
+        </div>
+
+        <section class="card" aria-label="What’s happening">
+          <div class="card__title">What’s happening</div>
+          <a class="trend" href="explore.html" aria-label="Trend">
+            <div class="trend__meta">
+              <div class="trend__tag"><span class="badge">Trending</span><span>Technology</span></div>
+              <div class="trend__topic">#CSSOnly</div>
+              <div class="trend__count">128K posts</div>
+            </div>
+            <span class="trend__more" aria-hidden="true"><svg><use href="#i-more" /></svg></span>
+          </a>
+          <a class="trend" href="explore.html" aria-label="Trend">
+            <div class="trend__meta">
+              <div class="trend__tag"><span class="badge">Live</span><span>World</span></div>
+              <div class="trend__topic">#ProductDesign</div>
+              <div class="trend__count">54.3K posts</div>
+            </div>
+            <span class="trend__more" aria-hidden="true"><svg><use href="#i-more" /></svg></span>
+          </a>
+          <a class="trend" href="explore.html" aria-label="Trend">
+            <div class="trend__meta">
+              <div class="trend__tag"><span class="badge">News</span><span>Business</span></div>
+              <div class="trend__topic">#RemoteWork</div>
+              <div class="trend__count">19.8K posts</div>
+            </div>
+            <span class="trend__more" aria-hidden="true"><svg><use href="#i-more" /></svg></span>
+          </a>
+          <div class="card__footer"><a href="explore.html">Show more</a></div>
+        </section>
+
+        <section class="card" aria-label="Who to follow">
+          <div class="card__title">Who to follow</div>
+          <div class="follow" role="group" aria-label="Suggestion">
+            <div class="follow__left">
+              <div class="avatar" aria-hidden="true" style="width:44px;height:44px">
+                <img src="assets/avatar.svg" alt="" />
+              </div>
+              <div class="follow__text">
+                <strong>UI Patterns</strong>
+                <span>@ui_patterns</span>
+              </div>
+            </div>
+            <button class="follow__btn" type="button">Follow</button>
+          </div>
+          <div class="follow" role="group" aria-label="Suggestion">
+            <div class="follow__left">
+              <div class="avatar" aria-hidden="true" style="width:44px;height:44px">
+                <img src="assets/avatar.svg" alt="" />
+              </div>
+              <div class="follow__text">
+                <strong>CSS Tips</strong>
+                <span>@css_tips_daily</span>
+              </div>
+            </div>
+            <button class="follow__btn" type="button">Follow</button>
+          </div>
+          <div class="card__footer"><a href="explore.html">Show more</a></div>
+        </section>
+      </aside>
+    </div>
+
+    <section id="compose" class="modal" aria-label="Compose modal">
+      <a class="modal__backdrop" href="#" aria-label="Close"></a>
+      <div class="modal__dialog" role="dialog" aria-modal="true" aria-label="Compose">
+        <div class="modal__top">
+          <a href="#" aria-label="Close">
+            <svg aria-hidden="true"><use href="#i-close" /></svg>
+          </a>
+          <div style="display:flex;gap:10px;align-items:center">
+            <a href="#theme-light" class="icon-btn" aria-label="Light theme">
+              <svg><use href="#i-emoji" /></svg>
+            </a>
+            <a href="#theme-dark" class="icon-btn" aria-label="Dark theme">
+              <svg><use href="#i-emoji" /></svg>
+            </a>
+          </div>
+        </div>
+        <div class="modal__content">
+          <div class="modal__row">
+            <div class="avatar" aria-hidden="true">
+              <img src="assets/avatar.svg" alt="" />
+            </div>
+            <div style="min-width:0;flex:1">
+              <textarea placeholder="What is happening?" aria-label="Compose"></textarea>
+            </div>
+          </div>
+        </div>
+        <div class="modal__footer">
+          <div class="pill-row" aria-hidden="true">
+            <button class="chip-btn" type="button" aria-label="Media"><svg><use href="#i-media" /></svg></button>
+            <button class="chip-btn" type="button" aria-label="GIF"><svg><use href="#i-gif" /></svg></button>
+            <button class="chip-btn" type="button" aria-label="Poll"><svg><use href="#i-poll" /></svg></button>
+            <button class="chip-btn" type="button" aria-label="Emoji"><svg><use href="#i-emoji" /></svg></button>
+            <button class="chip-btn" type="button" aria-label="Schedule"><svg><use href="#i-schedule" /></svg></button>
+          </div>
+          <div class="counter" aria-label="Character counter">
+            <span>0 / 280</span>
+            <span class="ring"></span>
+            <button class="modal__post" type="button">Post</button>
+          </div>
+        </div>
+      </div>
+    </section>
+  </body>
+</html>

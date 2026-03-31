@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Log in / X</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <span id="theme-light" class="sr-only" aria-hidden="true"></span>
+    <span id="theme-dark" class="sr-only" aria-hidden="true"></span>
+
+    <main class="page" id="main">
+      <section class="auth" aria-label="Login">
+        <div class="auth__top">
+          <div style="display:flex;align-items:center;gap:12px">
+            <svg class="brand-mark" aria-hidden="true" viewBox="0 0 120 120">
+              <path d="M92.1 17H106L75.6 51.6 111 103H83.7L62.3 72.5 35.5 103H21.5L54 66.1 20 17H48l19.4 27.7L92.1 17Zm-4.9 78.3h7.7L43.9 24.2h-8.3l51.6 71.1Z" />
+            </svg>
+            <div class="auth__title">Sign in to X</div>
+          </div>
+          <div style="display:flex;align-items:center;gap:10px">
+            <input class="sr-only" id="themeToggle" type="checkbox" />
+            <label class="toggle" for="themeToggle" title="Toggle theme">
+              <span class="toggle__text">Theme</span>
+              <span class="switch" aria-hidden="true"></span>
+            </label>
+          </div>
+        </div>
+
+        <form class="auth__body" action="index.html" method="get">
+          <div class="field">
+            <label for="email">Phone, email, or username</label>
+            <input id="email" name="email" type="email" placeholder="name@example.com" required autocomplete="username" />
+          </div>
+
+          <div class="field">
+            <label for="password">Password</label>
+            <input id="password" name="password" type="password" placeholder="••••••••" required minlength="6" autocomplete="current-password" />
+          </div>
+
+          <div class="auth__actions">
+            <button class="auth__submit" type="submit">Sign in</button>
+            <a href="index.html" style="color:var(--brand);font-weight:800">Back to Home</a>
+          </div>
+        </form>
+
+        <div class="auth__links">
+          <div style="display:flex;flex-wrap:wrap;gap:10px;align-items:center">
+            <a href="explore.html">Explore</a>
+            <span aria-hidden="true">·</span>
+            <a href="#theme-light">Light theme</a>
+            <span aria-hidden="true">·</span>
+            <a href="#theme-dark">Dark theme</a>
+          </div>
+        </div>
+      </section>
+    </main>
+  </body>
+</html>
